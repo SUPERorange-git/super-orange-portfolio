@@ -1,0 +1,55 @@
+/* The citrus accent follows the site's orange-fruit monogram. */
+:root { --gold: #ffad6e; --muted: #beb5ab; color: #f7f2e9; background: #171512; }
+body { background: #171512; }
+.brand { gap: 10px; }
+.brand img { width:26px; height:26px; }
+.brand span, .about h1 span, .contact h2 span, .text-link { color: var(--gold); }
+.contact-nav, .measurements, .hero-bottom, .hero-photo, .profile-image, .next-page, .contact, .media-dialog { background: #211e19; border-color: #40392e; box-shadow: none; }
+.hero-photo, .profile-image { border-radius: 4px; }
+.hero-photo img, .profile-image img { border-radius: 1px; }
+.hero-bottom, .photo-caption, .next-page>span { color: #e0d5c5; }
+.hero-copy h1 { color: var(--gold); }
+.hero h1>span { color: #faf5e9; }
+.next-page { border-radius: 4px; }
+.shoot-introduction { display: grid; grid-template-columns: 1.1fr minmax(215px,.7fr); align-items: center; gap: clamp(32px,6vw,100px); margin-block: 64px 36px; padding: clamp(30px,5vw,72px) clamp(30px,8vw,112px); background: #f5eddb; color: #302419; }
+.intro-letter h2 { font-size: clamp(48px,6.3vw,92px); line-height: 1.12; font-weight: 600; letter-spacing: -.055em; }
+.intro-letter h2 span { color: #ad461b; }
+.intro-letter p { margin: 26px 0; max-width: 27em; font-size: 15px; line-height: 1.95; color: #625448; }
+.intro-start { display: inline-flex; align-items: center; gap: 12px; background: #302419; color: #fff5e4; font-size: 14px; padding: 14px 22px; border-radius: 30px; }
+.intro-start:hover { background: #88401d; }
+.intro-still { width: min(100%, 275px); margin: 0 auto; padding: 10px 10px 0; background: #fffaf0; box-shadow: 0 10px 25px #47230820; transform: rotate(1.6deg); }
+.intro-still button { width: 100%; display: block; position: relative; }
+.intro-still img { width: 100%; height: auto; aspect-ratio: 640/1138; }
+.intro-time { position: absolute; bottom: 10px; right: 10px; background: #16120fda; color: white; font: 12px/1.4 monospace; padding: 3px 7px; border-radius: 2px; }
+.intro-still figcaption { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 13px 2px; font-size: 11px; color: #68594b; }
+.intro-still figcaption span { color: #302419; font-size: 15px; font-family: Georgia,'SimSun',serif; }
+.works { margin-inline: 36px; }
+.works .section-top { align-items: end; flex-direction: row; }
+.works h2 { text-align: left; }
+.shoot-reel { margin-top: 24px; }
+.reel-controls, .reel-controls>div, .reel-name { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.reel-controls { color: var(--muted); font-size: 12px; border-top: 1px solid #463c30; padding: 17px 0; }
+.reel-controls b { font-variant-numeric: tabular-nums; color: var(--gold); font-weight: 500; margin-left: 12px; }
+.reel-controls button, .reel-play { width: 42px; height: 42px; border-radius: 50%; border: 1px solid #766555; display: grid; place-items: center; }
+.reel-controls button:disabled { opacity: .3; }
+.reel-controls button:not(:disabled):hover { color: var(--gold); border-color: var(--gold); }
+.reel-track { position: relative; overflow-x: auto; display: grid; grid-auto-flow: column; grid-auto-columns: clamp(230px,28vw,355px); gap: clamp(14px,2vw,26px); scroll-snap-type: x proximity; overscroll-behavior-x: contain; padding: 6px 0 20px; scrollbar-color: #ab7b53 #2e2923; scrollbar-width: thin; }
+.reel-film { min-width: 0; text-align: left; scroll-snap-align: start; }
+.reel-film:focus-visible { outline-offset: -2px; }
+.reel-cover { position: relative; display: block; overflow: hidden; aspect-ratio: 3/4; background: #26231f; border-radius: 4px; }
+.reel-cover img { height: 100%; object-fit: cover; transition: transform .55s ease-out; }
+.reel-play { position: absolute; right: 12px; bottom: 12px; width: 34px; height: 34px; color: white; background: #211c16c9; border-color: #ffffff70; }
+.reel-name { padding: 13px 0 8px; font-size: 16px; }
+.reel-name small { color: var(--muted); font-size: 11px; flex-shrink: 0; }
+@media (hover:hover) and (prefers-reduced-motion:no-preference) { .reel-film:hover img { transform: scale(1.025); } }
+@media(max-width:700px) {
+  .shoot-introduction { grid-template-columns: 1fr; margin: 32px 22px; padding: 30px 24px; gap: 28px; }
+  .intro-letter h2 { font-size: clamp(38px,10vw,58px); }
+  .intro-letter h2 br { display:none; }
+  .intro-letter p { margin: 16px 0 20px; font-size: 14px; }
+  .intro-still { max-width: 220px; }
+  .works { margin-inline: 22px; }
+  .works .section-top { display:block; }
+  .filters { justify-content:flex-start; gap:20px; }
+  .reel-track { grid-auto-columns: min(78vw,310px); }
+}
